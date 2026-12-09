@@ -1,4 +1,4 @@
-console.log("Hello Git World!"); 
-for (let i = 0; i < 5; i++) {
-    console.log(i);
-}                   
+console.log("Hello Music World!"); 
+for(var i = 0; i < 5; i++) {
+    console.log("This is iteration number: " + i);
+}
